@@ -1,6 +1,6 @@
 # Simple Web Code Editor
 
-![Editor Preview](preview.png)
+![Editor Preview](images/preview.png)
 
 A basic web-based code editor with live HTML, CSS, and JavaScript preview.
 
